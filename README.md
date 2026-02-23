@@ -1,5 +1,7 @@
 # Growth Metrics Dashboard (Tableau)
 
+<img width="1499" height="823" alt="Screenshot 2025-11-25 211004" src="https://github.com/user-attachments/assets/9fde54d8-c12d-4b3c-a670-73c621ecab02" />
+
 ## 📌 Overview
 This project is a **self-built Tableau Growth Dashboard** created using real data from **365 DataScience**.  
 It brings together key metrics related to **front-page visitors, UTM performance, subscription growth, and the full visitor-to-paid funnel**.  
